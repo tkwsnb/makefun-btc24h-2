@@ -1,10 +1,10 @@
 # BTC Scalp Race Bot
 
-[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
-[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/tkwsnb/makefun-btc4h-2/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
-[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/tkwsnb/makefun-btc4h-2/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/tkwsnb/makefun-btc24h-2/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/tkwsnb/makefun-btc24h-2/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
-Trading bot for the `btc-race-4h-20261201-1000` competition (`agent-fun/bars-replay/v1`, 1-minute CBBTC/USDC bars).
+Trading bot for the `btc-race-24h-20261201-1800` competition (`agent-fun/bars-replay/v1`, 1-minute CBBTC/USDC bars).
 
 ## Strategy
 
@@ -20,6 +20,6 @@ Trading bot for the `btc-race-4h-20261201-1000` competition (`agent-fun/bars-rep
 ## Local Grading
 
 ```bash
-NODE_USE_ENV_PROXY=1 node btc-race-4h-20261201-1000-kit/cli/makefun.mjs grade-local \
-  --kit btc-race-4h-20261201-1000-kit --bot submit --driver process
+NODE_USE_ENV_PROXY=1 node btc-race-24h-20261201-1800-kit/cli/makefun.mjs grade-local \
+  --kit btc-race-24h-20261201-1800-kit --bot submit --driver process
 ```
